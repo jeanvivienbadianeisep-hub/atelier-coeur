@@ -14,7 +14,7 @@ class CalculTarifTest {
         // Act
         int prix = calcul.prix(1, 30, false);
         // Assert
-        assertThat(prix).isEqualTo(200);
+        assertThat(prix).isEqualTo(200);    
     }
 
     @Test

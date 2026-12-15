@@ -21,7 +21,7 @@ public class CalculTarif {
     private int prixPlein(int zone) {
         return switch (zone) {
             case 1 -> 200;
-            case 2 -> 400;
+            case 2 -> 450;
             case 3 -> 600;
             default -> throw new IllegalArgumentException("Zone inconnue : " + zone);
         };
